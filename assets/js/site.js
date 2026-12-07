@@ -36,6 +36,7 @@
     'Human-AI Collaboration': '#0a6cff',
     'Trust & Adoption': '#5e5ce6',
     'Future of Work': '#0f9d8a',
+    'Responsible AI': '#c2410c',
     'AI in Education': '#30b0c7',
     'Cognitive Effects': '#7c5cd6',
     'Inclusive Design': '#e0578b',

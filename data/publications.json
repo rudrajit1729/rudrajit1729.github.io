@@ -4,18 +4,19 @@
   "type": "Preprint",
   "title": "“What Should I Do?” Guidelines for Responsibly Integrating AI in Software Engineering",
   "authors": "R Choudhuri, F A Moussaoui, C Badea, C Bird, J L Butler, B Houck, M Burnett, A Sarma",
-  "venue": "Under review, 2026. Microsoft",
+  "venue": "Preprint, Nov 2026. Microsoft",
   "venueShort": "Preprint",
   "year": 2026,
   "award": null,
-  "url": null,
-  "pdf": null,
+  "url": "https://arxiv.org/abs/2611.28996",
+  "pdf": "https://arxiv.org/pdf/2611.28996",
   "data": "https://doi.org/10.5281/zenodo.23555180",
   "slides": null,
   "selected": true,
   "tags": [
    "Human-AI Collaboration",
-   "Trust & Adoption"
+   "Future of Work",
+   "Responsible AI"
   ],
   "abstract": "Speculations abound about the “right” ways for developers to integrate AI into their software engineering (SE) work, but the evidence that exists is sparse and contradictory. Yet, developers are held responsible for the products they ship with (or without) AI's help, so they need to integrate AI in responsible ways. To address this gap, we conducted a two-phase, large-scale investigation with 1,118 developers at Microsoft, GitHub, and Pfizer. In Phase 1, we surveyed 860 developers at Microsoft on where they sought and resisted AI support in their daily work, and from their accounts, synthesized 35 developer-facing guidelines: 29 across five categories of SE work and 6 cross-cutting ones. A year later, as AI capabilities and developers' experiences co-evolved, we validated them in Phase 2 with 258 developers in technology (Microsoft, GitHub) and biopharmaceutical (Pfizer) domains. Developers in our study found the guidelines clearly worded (92%) and relevant to their work (91%), and most wanted to adopt them in their own work (89%). We also report how developers described operationalizing these guidelines in practice: using AI to refine their craft and delegate verifiable work, while keeping judgment and accountability for themselves. For relationship-centric work, endorsement varied with developers' domain and their SE and AI experience. Overall, we offer concrete advice from in-the-trenches developers to other in-the-trenches developers, and a shared vocabulary that engineering teams can adopt to integrate AI well in their work.",
   "methods": [
@@ -251,7 +252,8 @@
   "selected": true,
   "tags": [
    "Human-AI Collaboration",
-   "Future of Work"
+   "Future of Work",
+   "Responsible AI"
   ],
   "abstract": "Developers spend roughly one-tenth of their workday writing code, yet most AI tooling targets that fraction. This paper asks what should be built for the rest. We surveyed 860 Microsoft developers to understand where they want AI support, and where they want it to stay out. Using a human-in-the-loop, multi-model council-based thematic analysis, we identify 22 AI systems that developers want built across five task categories. For each, we describe the problem it solves, what makes it hard to build, and the constraints developers place on its behavior. Our findings point to a growing right-shift burden in AI-assisted development: developers wanted systems that embed quality signals earlier in their workflow to keep pace with accelerating code generation, while enforcing explicit authority scoping, provenance, uncertainty signaling, and least-privilege access throughout. This tension reveals a pattern we call \"bounded delegation\": developers wanted AI to absorb the assembly work surrounding their craft, never the craft itself. That boundary tracks where they locate professional identity, suggesting that the value of AI tooling may lie as much in where and how precisely it stops as in what it does.",
   "methods": [
@@ -344,7 +346,8 @@
   "selected": true,
   "tags": [
    "Human-AI Collaboration",
-   "Future of Work"
+   "Future of Work",
+   "Responsible AI"
   ],
   "abstract": "Generative AI is reshaping software work, yet we lack clear guidance on where developers most need support and how to design it responsibly. We report a large-scale, mixed-methods study of N=860 developers examining where, why, and how they seek or limit AI help across SE tasks. Using cognitive appraisal theory, we provide the first empirically validated mapping of developers' task appraisals to AI adoption patterns and Responsible AI (RAI) priorities. Appraisals predict AI openness and use, revealing distinct patterns: strong current use and demand for improvement in core work (e.g., coding, testing); high demand to reduce toil (e.g., documentation, operations); and clear limits for identity- and relationship-centric work (e.g., mentoring). RAI priorities vary by context: reliability and security for systems-facing tasks; transparency, alignment, and steerability to maintain control; and fairness and inclusiveness for human-facing work. Our results offer concrete, contextual guidance for delivering AI where it matters to developers and their work.",
   "methods": [

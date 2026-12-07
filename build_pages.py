@@ -2,7 +2,7 @@
 Run: python3 build_pages.py"""
 import pathlib, re
 ROOT = pathlib.Path(__file__).parent
-V = "55"
+V = "56"
 FAV = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E"
        "%3Cstop offset='0' stop-color='%230a6cff'/%3E%3Cstop offset='1' stop-color='%235e5ce6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='16' fill='url(%23g)'/%3E"
        "%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E")
@@ -153,6 +153,7 @@ pubs = '''  <div class="page-hero reveal">
 
 # ---------------- Talks & media ----------------
 TALKS = [
+ ("Dec", "2026", "AI Where It Matters: A Worker-Centric Approach to Designing Trustworthy AI and Integrating It Responsibly in Software Engineering", "Ph.D. dissertation defense, Oregon State University", "phd-defense.pdf"),
  ("Aug", "2026", "What Makes a Great Co-Worker in an AI-Native Workplace?", "Internship talk, Tech Futures Group, Microsoft", "great-coworker.pdf"),
  ("Sep", "2025", "AI Where It Matters: Where, Why, and How Developers Want AI Support in Daily Work", "Internship talk, SAINTES Group, Microsoft Research", "ai-where-it-matters.pdf"),
  ("Jul", "2025", "What Needs Attention? Designing for Appropriate Trust in AI", "Invited talk, Appropriate Reliance Group, Microsoft Research", "TrustGen_Journal.pdf"),
