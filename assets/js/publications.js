@@ -1,7 +1,7 @@
 (async function () {
   const { esc, getJSON, boldMe, ICONS, FIELDS, toast } = window.Site;
   const $ = id => document.getElementById(id);
-  const TYPES = ['Journal', 'Conference', 'Magazine', 'Book Chapter', 'Preprint'];
+  const TYPES = ['Journal', 'Conference', 'Magazine', 'Book Chapter', 'Thesis', 'Preprint'];
 
   let PUBS = [];
   try { PUBS = await getJSON('/data/publications.json'); }
@@ -237,9 +237,9 @@
     const word = (p.title.match(/[A-Za-z]{4,}/) || ['paper'])[0].toLowerCase();
     const key = `${first}${p.year}${word}`;
     const authors = p.authors.replace(/,?\s+and\s+/g, ', ').split(/\s*,\s*/).filter(Boolean).join(' and ');
-    const kind = { Journal: 'article', Magazine: 'article', Conference: 'inproceedings', 'Book Chapter': 'incollection', Preprint: 'misc' }[p.type];
-    const venueField = { article: 'journal', inproceedings: 'booktitle', incollection: 'booktitle', techreport: 'institution', misc: 'howpublished' }[kind];
-    const lines = [`@${kind}{${key},`, `  title = {${p.title}},`, `  author = {${authors}},`, `  ${venueField} = {${p.venue.replace(/,\s*(Vol\.|pages?|\d{4}).*$/i, '')}},`, `  year = {${p.year}},`];
+    const kind = { Journal: 'article', Magazine: 'article', Conference: 'inproceedings', 'Book Chapter': 'incollection', Thesis: /M\.S\./.test(p.venue) ? 'mastersthesis' : 'phdthesis', Preprint: 'misc' }[p.type];
+    const venueField = { article: 'journal', inproceedings: 'booktitle', incollection: 'booktitle', phdthesis: 'school', mastersthesis: 'school', techreport: 'institution', misc: 'howpublished' }[kind];
+    const lines = [`@${kind}{${key},`, `  title = {${p.title}},`, `  author = {${authors}},`, `  ${venueField} = {${p.venue.replace(/^(M\.S\.|Ph\.D\.) (Thesis|Dissertation),\s*/, '').replace(/,\s*(Vol\.|pages?|\d{4}).*$/i, '')}},`, `  year = {${p.year}},`];
     if (p.url && /doi\.org\//.test(p.url)) { p.doi = p.url; } if (p.doi) lines.push(`  doi = {${p.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//, '')}},`);
     if (p.award) lines.push(`  note = {${p.award}},`);
     lines[lines.length - 1] = lines[lines.length - 1].replace(/,$/, '');
