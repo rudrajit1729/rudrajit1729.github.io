@@ -1,5 +1,32 @@
 [
  {
+  "id": "choudhuri2026dissertation",
+  "type": "Thesis",
+  "title": "AI Where It Matters: A Worker-Centric Approach to Designing Trustworthy AI and Integrating It Responsibly in Software Engineering",
+  "authors": "R Choudhuri",
+  "venue": "Ph.D. Dissertation, Oregon State University, 2026",
+  "venueShort": "OSU",
+  "year": 2026,
+  "award": null,
+  "url": "https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/fn1077642",
+  "pdf": "/assets/pdf/ChoudhuriRudrajit2026.pdf",
+  "data": null,
+  "slides": null,
+  "selected": false,
+  "tags": [
+   "Human-AI Collaboration",
+   "Trust & Adoption",
+   "Future of Work",
+   "Responsible AI"
+  ],
+  "abstract": "The software industry has invested heavily in asking, “Can AI do this piece of software engineering (SE) work?” Yet far less is known about “Should AI do it? If so, which parts, how much, and under what conditions?” These questions matter because developers remain ultimately accountable for what they ship, with or without AI’s help. Economists have long made the case for augmenting rather than replacing workers, but that argument offers little guidance on which parts of the work AI should take on, or how. In this dissertation, I take a worker-centric approach to address this gap. My central thesis is that developers’ cognitive experiences of their daily work (i.e., how they value, identify with, perceive accountability for, and find cognitively demanding different aspects of it) and their cognitive styles (i.e., the varied ways they work with technology) can (1) inform where, why, and how they value AI support and what AI tools to build for it; (2) characterize what drives their trust and adoption of these tools and how to design them to be trustworthy; and (3) guide how developers can integrate AI responsibly across their work. To investigate this thesis, I conducted large-scale, mixed-methods empirical studies with hundreds of developers across frontier technology and biopharmaceutical companies. Drawing on cognitive appraisal theory, I surveyed 860 developers at Microsoft and found that their experiences predicted both their openness to and use of AI across SE work. Developers valued AI support to refine their craft while retaining decision agency and oversight, and to take on system-facing toil, while limiting AI in identity- and relationship-centric work. Their priorities for responsible AI support also varied across these work contexts and cognitive styles. Next, I mapped an AI opportunity space, identifying where to build, improve, sustain, or de-prioritize AI support, and characterized 22 AI tools developers wanted built next. These findings revealed a pattern I term “bounded delegation”: developers wanted to delegate the assembly work around their craft while retaining the craft itself. This boundary has two sides: the trust side reflects the limits of current AI tools and may shift as they become more or less trustworthy, while the agency side reflects what developers chose to retain regardless of AI’s capabilities. To investigate the trust side, I developed a theoretically grounded statistical model of developers’ trust and adoption of AI tools, validated through a survey of 238 developers at GitHub and Microsoft. I found that three classes of factors, i.e., AI’s system and output quality, functional value, and goal maintenance, were significantly associated with trust, which, together with developers’ cognitive styles, was in turn associated with their intention to adopt these tools. Yet the factors most strongly associated with trust were those developers perceived existing tools to support least. I then examined their open-ended accounts to understand these shortfalls, identifying concrete priorities for designing trustworthy AI tools. Even so, trust alone does not settle how developers should integrate AI responsibly across their work. To guide these decisions, I synthesized 35 guidelines from the open-ended accounts of 860 developers at Microsoft. To validate these guidelines, I conducted a follow-up study a year later with an independent sample of 258 developers at Microsoft, GitHub, and Pfizer, spanning diverse SE and AI experience. Developers found the guidelines clear (92%) and relevant (91%), and 89% wanted to adopt them in their own work. Overall, these guidelines offer engineering teams a shared vocabulary for making deliberate decisions about where AI belongs in their work. Building on these studies, I outline three directions for future research: sustaining meaningful work as developers’ roles and identities evolve, fostering appropriate trust while weighing user-experience trade-offs, and supporting responsible handoffs of AI-supported work. Together, this dissertation establishes worker-centric foundations for designing trustworthy AI and integrating it responsibly across developers’ daily work, delivering AI where it matters in software engineering.",
+  "methods": [
+   "Large-scale surveys",
+   "Mixed methods analysis",
+   "Design frameworks & guidelines"
+  ]
+ },
+ {
   "id": "choudhuri2026guidelines",
   "type": "Preprint",
   "title": "“What Should I Do?” Guidelines for Responsibly Integrating AI in Software Engineering",
@@ -466,6 +493,29 @@
   "selected": false,
   "tags": [
    "AI in Education"
+  ],
+  "abstract": "Generative AI (genAI) tools (e.g., ChatGPT, Copilot) have become ubiquitous in software engineering (SE). As SE educators, it behooves us to understand the consequences of genAI usage among SE students and to create a holistic view of where these tools can be successfully used. Through 16 reflective interviews with SE students, we explored their academic experiences of using genAI tools to complement SE learning and implementations. We uncover the contexts where these tools are helpful and where they pose challenges, along with examining why these challenges arise and how they impact students. We validated our findings through member checking and triangulation with instructors. Our findings provide practical considerations of where and why genAI should (not) be used in the context of supporting SE students.",
+  "methods": [
+   "Interviews & field studies"
+  ]
+ },
+ {
+  "id": "choudhuri2024thesis",
+  "type": "Thesis",
+  "title": "Insights from the Frontline: GenAI Utilization Among Software Engineering Students",
+  "authors": "R Choudhuri",
+  "venue": "M.S. Thesis, Oregon State University, 2024",
+  "venueShort": "OSU",
+  "year": 2024,
+  "award": null,
+  "url": "https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/1c18dq00d",
+  "pdf": "/assets/pdf/ChoudhuriRudrajit2024.pdf",
+  "data": null,
+  "slides": null,
+  "selected": false,
+  "tags": [
+   "AI in Education",
+   "Human-AI Collaboration"
   ],
   "abstract": "Generative AI (genAI) tools (e.g., ChatGPT, Copilot) have become ubiquitous in software engineering (SE). As SE educators, it behooves us to understand the consequences of genAI usage among SE students and to create a holistic view of where these tools can be successfully used. Through 16 reflective interviews with SE students, we explored their academic experiences of using genAI tools to complement SE learning and implementations. We uncover the contexts where these tools are helpful and where they pose challenges, along with examining why these challenges arise and how they impact students. We validated our findings through member checking and triangulation with instructors. Our findings provide practical considerations of where and why genAI should (not) be used in the context of supporting SE students.",
   "methods": [
