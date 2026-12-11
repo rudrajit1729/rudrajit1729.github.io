@@ -1,5 +1,79 @@
 [
  {
+  "id": "choudhuri2026guidelines",
+  "type": "Conference",
+  "title": "“What Should I Do?” Guidelines for Responsibly Integrating AI in Software Engineering",
+  "authors": "R Choudhuri, F A Moussaoui, C Badea, C Bird, J L Butler, B Houck, M Burnett, A Sarma",
+  "venue": "49th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice, ICSE-SEIP 2027, Dublin, Ireland",
+  "venueShort": "ICSE-SEIP",
+  "year": 2027,
+  "award": null,
+  "url": "https://arxiv.org/abs/2611.28996",
+  "pdf": "https://arxiv.org/pdf/2611.28996",
+  "data": "https://doi.org/10.5281/zenodo.23555180",
+  "slides": null,
+  "selected": true,
+  "tags": [
+   "Human-AI Collaboration",
+   "Future of Work",
+   "Responsible AI"
+  ],
+  "abstract": "Speculations abound about the “right” ways for developers to integrate AI into their software engineering (SE) work, but the evidence that exists is sparse and contradictory. Yet, developers are held responsible for the products they ship with (or without) AI's help, so they need to integrate AI in responsible ways. To address this gap, we conducted a two-phase, large-scale investigation with 1,118 developers at Microsoft, GitHub, and Pfizer. In Phase 1, we surveyed 860 developers at Microsoft on where they sought and resisted AI support in their daily work, and from their accounts, synthesized 35 developer-facing guidelines: 29 across five categories of SE work and 6 cross-cutting ones. A year later, as AI capabilities and developers' experiences co-evolved, we validated them in Phase 2 with 258 developers in technology (Microsoft, GitHub) and biopharmaceutical (Pfizer) domains. Developers in our study found the guidelines clearly worded (92%) and relevant to their work (91%), and most wanted to adopt them in their own work (89%). We also report how developers described operationalizing these guidelines in practice: using AI to refine their craft and delegate verifiable work, while keeping judgment and accountability for themselves. For relationship-centric work, endorsement varied with developers' domain and their SE and AI experience. Overall, we offer concrete advice from in-the-trenches developers to other in-the-trenches developers, and a shared vocabulary that engineering teams can adopt to integrate AI well in their work.",
+  "methods": [
+   "Large-scale surveys",
+   "Mixed methods analysis",
+   "Design frameworks & guidelines"
+  ]
+ },
+ {
+  "id": "choudhuri2026tact",
+  "type": "Conference",
+  "title": "TACT: A Pragmatic Approach to Qualitative Analysis with an AI Council",
+  "authors": "R Choudhuri, C Bird, C Badea, A Sarma",
+  "venue": "49th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice, ICSE-SEIP 2027, Dublin, Ireland",
+  "venueShort": "ICSE-SEIP",
+  "year": 2027,
+  "award": null,
+  "url": "https://arxiv.org/pdf/2611.05702",
+  "pdf": "https://arxiv.org/pdf/2611.05702",
+  "data": "https://github.com/rudrajit1729/TACT",
+  "slides": null,
+  "selected": true,
+  "tags": [
+   "Human-AI Collaboration"
+  ],
+  "abstract": "Qualitative data can tell software teams what their stakeholders need, yet rigorously analyzing thousands of qualitative responses takes expert time that few teams can afford or justify. Teams therefore often face a false choice: leave the responses unanalyzed, or hand them to a large language model and accept its interpretation and judgment. We take a pragmatic approach to AI-assisted qualitative analysis and present TACT (Traceable AI Council for Thematic analysis), a procedure that enables such analysis at scale while keeping teams in control of interpretation and judgment. TACT comes in two variants: TACT-Lite, the core AI council procedure, and TACT-Full, which adds adversaries (models from other model families that critique each model's output) and a decision model that surfaces high-uncertainty code assignments. We evaluated TACT on an independent dataset of 256 Stack Overflow threads qualitatively coded by other researchers. Against their labels, TACT's candidate codebook achieved an F1 of 0.75–0.77 and its final coding an F1 of 0.71–0.72. On a held-out sample, agreement between our own manual coding and TACT's coding was Cohen's κ of 0.79–0.85. TACT is also economical: model calls cost $13.77 (TACT-Lite) to $33.59 (TACT-Full) per 100 threads. Finally, drawing on our experience building and validating TACT, we identify pitfalls in AI-assisted qualitative analysis, describe safeguards to address them, and offer guidance for teams and researchers applying TACT in practice.",
+  "methods": [
+   "LLM-based tools & evaluation",
+   "Mixed methods analysis"
+  ]
+ },
+ {
+  "id": "choudhuri2026boldly",
+  "type": "Conference",
+  "title": "“To Boldly Go Where No One Has Gone Before”: What Has AI Let Developers Unlock?",
+  "authors": "R Choudhuri, J L Butler, C Bird, C Badea, B Houck, A Sarma",
+  "venue": "49th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice, ICSE-SEIP 2027, Dublin, Ireland",
+  "venueShort": "ICSE-SEIP",
+  "year": 2027,
+  "award": null,
+  "url": "https://arxiv.org/pdf/2610.23708",
+  "pdf": "https://arxiv.org/pdf/2610.23708",
+  "data": "https://zenodo.org/records/23311081",
+  "slides": null,
+  "selected": true,
+  "tags": [
+   "Human-AI Collaboration",
+   "Future of Work"
+  ],
+  "abstract": "Measuring AI by how much faster developers work is like judging electricity by how much faster it spun a steam-era factory. A fuller measure asks what new work becomes possible. We surveyed 331 software developers at Microsoft about what AI lets them do that they could not do before and analyzed their answers using reflexive thematic analysis with a human-in-the-loop, multi-model AI council. Developers described doing familiar work faster (Faster, 45%), undertaking work previously beyond their reach (Further, 36.9%), and taking on new kinds of work centered on building for and directing AI agents (Afresh, 12.4%). Across these accounts, learning and scaffolding ran in both directions: developers learned new skills with AI while externalizing their tacit knowledge as the context and standards that guide AI's work. Drawing on Vygotsky's zone of proximal development, we frame developers and AI as joint learners whose zones meet at the skill-judgment nexus: AI can supply skill faster than it can reliably judge its own work, and developers must continuously bridge that gap. Whether they do sets them on one of two paths. On one, developers' judgment grows alongside AI's skill, and they codify what they learn so the loop keeps turning. On the other, they become hollow orchestrators, approving work they can no longer judge and losing the identity and meaning they once drew from it. Based on our findings, we offer a two-way scaffolding playbook to help developers, teams, and tool builders take the first path.",
+  "methods": [
+   "Large-scale surveys",
+   "Mixed methods analysis",
+   "Design frameworks & guidelines"
+  ]
+ },
+ {
   "id": "choudhuri2026dissertation",
   "type": "Thesis",
   "title": "AI Where It Matters: A Worker-Centric Approach to Designing Trustworthy AI and Integrating It Responsibly in Software Engineering",
@@ -27,55 +101,6 @@
   ]
  },
  {
-  "id": "choudhuri2026guidelines",
-  "type": "Preprint",
-  "title": "“What Should I Do?” Guidelines for Responsibly Integrating AI in Software Engineering",
-  "authors": "R Choudhuri, F A Moussaoui, C Badea, C Bird, J L Butler, B Houck, M Burnett, A Sarma",
-  "venue": "Preprint, Nov 2026. Microsoft",
-  "venueShort": "Preprint",
-  "year": 2026,
-  "award": null,
-  "url": "https://arxiv.org/abs/2611.28996",
-  "pdf": "https://arxiv.org/pdf/2611.28996",
-  "data": "https://doi.org/10.5281/zenodo.23555180",
-  "slides": null,
-  "selected": true,
-  "tags": [
-   "Human-AI Collaboration",
-   "Future of Work",
-   "Responsible AI"
-  ],
-  "abstract": "Speculations abound about the “right” ways for developers to integrate AI into their software engineering (SE) work, but the evidence that exists is sparse and contradictory. Yet, developers are held responsible for the products they ship with (or without) AI's help, so they need to integrate AI in responsible ways. To address this gap, we conducted a two-phase, large-scale investigation with 1,118 developers at Microsoft, GitHub, and Pfizer. In Phase 1, we surveyed 860 developers at Microsoft on where they sought and resisted AI support in their daily work, and from their accounts, synthesized 35 developer-facing guidelines: 29 across five categories of SE work and 6 cross-cutting ones. A year later, as AI capabilities and developers' experiences co-evolved, we validated them in Phase 2 with 258 developers in technology (Microsoft, GitHub) and biopharmaceutical (Pfizer) domains. Developers in our study found the guidelines clearly worded (92%) and relevant to their work (91%), and most wanted to adopt them in their own work (89%). We also report how developers described operationalizing these guidelines in practice: using AI to refine their craft and delegate verifiable work, while keeping judgment and accountability for themselves. For relationship-centric work, endorsement varied with developers' domain and their SE and AI experience. Overall, we offer concrete advice from in-the-trenches developers to other in-the-trenches developers, and a shared vocabulary that engineering teams can adopt to integrate AI well in their work.",
-  "methods": [
-   "Large-scale surveys",
-   "Mixed methods analysis",
-   "Design frameworks & guidelines"
-  ]
- },
- {
-  "id": "choudhuri2026tact",
-  "type": "Preprint",
-  "title": "TACT: A Pragmatic Approach to Qualitative Analysis with an AI Council",
-  "authors": "R Choudhuri, C Bird, C Badea, A Sarma",
-  "venue": "Preprint, Nov 2026. Microsoft",
-  "venueShort": "Preprint",
-  "year": 2026,
-  "award": null,
-  "url": "https://arxiv.org/pdf/2611.05702",
-  "pdf": "https://arxiv.org/pdf/2611.05702",
-  "data": "https://github.com/rudrajit1729/TACT",
-  "slides": null,
-  "selected": true,
-  "tags": [
-   "Human-AI Collaboration"
-  ],
-  "abstract": "Qualitative data can tell software teams what their stakeholders need, yet rigorously analyzing thousands of qualitative responses takes expert time that few teams can afford or justify. Teams therefore often face a false choice: leave the responses unanalyzed, or hand them to a large language model and accept its interpretation and judgment. We take a pragmatic approach to AI-assisted qualitative analysis and present TACT (Traceable AI Council for Thematic analysis), a procedure that enables such analysis at scale while keeping teams in control of interpretation and judgment. TACT comes in two variants: TACT-Lite, the core AI council procedure, and TACT-Full, which adds adversaries (models from other model families that critique each model's output) and a decision model that surfaces high-uncertainty code assignments. We evaluated TACT on an independent dataset of 256 Stack Overflow threads qualitatively coded by other researchers. Against their labels, TACT's candidate codebook achieved an F1 of 0.75–0.77 and its final coding an F1 of 0.71–0.72. On a held-out sample, agreement between our own manual coding and TACT's coding was Cohen's κ of 0.79–0.85. TACT is also economical: model calls cost $13.77 (TACT-Lite) to $33.59 (TACT-Full) per 100 threads. Finally, drawing on our experience building and validating TACT, we identify pitfalls in AI-assisted qualitative analysis, describe safeguards to address them, and offer guidance for teams and researchers applying TACT in practice.",
-  "methods": [
-   "LLM-based tools & evaluation",
-   "Mixed methods analysis"
-  ]
- },
- {
   "id": "schutz2026vibeparadox",
   "type": "Preprint",
   "title": "The Vibe Paradox: What EEG Reveals About Your Brain When Vibe Coding",
@@ -97,31 +122,6 @@
   "methods": [
    "Controlled experiments",
    "Mixed methods analysis"
-  ]
- },
- {
-  "id": "choudhuri2026boldly",
-  "type": "Preprint",
-  "title": "“To Boldly Go Where No One Has Gone Before”: What Has AI Let Developers Unlock?",
-  "authors": "R Choudhuri, J L Butler, C Bird, C Badea, B Houck, A Sarma",
-  "venue": "Preprint, Oct 2026. Microsoft",
-  "venueShort": "Preprint",
-  "year": 2026,
-  "award": null,
-  "url": "https://arxiv.org/pdf/2610.23708",
-  "pdf": "https://arxiv.org/pdf/2610.23708",
-  "data": "https://zenodo.org/records/23311081",
-  "slides": null,
-  "selected": true,
-  "tags": [
-   "Human-AI Collaboration",
-   "Future of Work"
-  ],
-  "abstract": "Measuring AI by how much faster developers work is like judging electricity by how much faster it spun a steam-era factory. A fuller measure asks what new work becomes possible. We surveyed 331 software developers at Microsoft about what AI lets them do that they could not do before and analyzed their answers using reflexive thematic analysis with a human-in-the-loop, multi-model AI council. Developers described doing familiar work faster (Faster, 45%), undertaking work previously beyond their reach (Further, 36.9%), and taking on new kinds of work centered on building for and directing AI agents (Afresh, 12.4%). Across these accounts, learning and scaffolding ran in both directions: developers learned new skills with AI while externalizing their tacit knowledge as the context and standards that guide AI's work. Drawing on Vygotsky's zone of proximal development, we frame developers and AI as joint learners whose zones meet at the skill-judgment nexus: AI can supply skill faster than it can reliably judge its own work, and developers must continuously bridge that gap. Whether they do sets them on one of two paths. On one, developers' judgment grows alongside AI's skill, and they codify what they learn so the loop keeps turning. On the other, they become hollow orchestrators, approving work they can no longer judge and losing the identity and meaning they once drew from it. Based on our findings, we offer a two-way scaffolding playbook to help developers, teams, and tool builders take the first path.",
-  "methods": [
-   "Large-scale surveys",
-   "Mixed methods analysis",
-   "Design frameworks & guidelines"
   ]
  },
  {
