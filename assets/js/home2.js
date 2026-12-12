@@ -102,7 +102,7 @@
     renderNews('all');
     document.getElementById('stat-pubs').dataset.to = pubs.length;
 
-    const ids = ['choudhuri2026copilot', 'miller2026examples', 'choudhuri2026thinking', 'choudhuri2026attention',
+    const ids = ['choudhuri2026copilot', 'miller2026examples', 'choudhuri2026guidelines', 'choudhuri2026tact', 'choudhuri2026thinking', 'choudhuri2026attention',
       'choudhuri2026matters', 'choudhuri2026coworker', 'choudhuri2026ysnp', 'choudhuri2026ainative',
       'choudhuri2025guides', 'choudhuri2025frontline', 'choudhuri2024far', 'halder2026conditional'];
     const sel = ids.map(id => pubs.find(p => p.id === id)).filter(Boolean);
