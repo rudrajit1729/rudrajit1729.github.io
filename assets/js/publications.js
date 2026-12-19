@@ -236,10 +236,10 @@
     const first = (p.authors.split(/,| and /)[0] || 'choudhuri').trim().split(/\s+/).pop().replace(/[^A-Za-z]/g, '').toLowerCase();
     const word = (p.title.match(/[A-Za-z]{4,}/) || ['paper'])[0].toLowerCase();
     const key = `${first}${p.year}${word}`;
-    const authors = p.authors.replace(/,?\s+and\s+/g, ', ').split(/\s*,\s*/).filter(Boolean).join(' and ');
+    const authors = p.authors.replace(/\*/g, '').replace(/,?\s+and\s+/g, ', ').split(/\s*,\s*/).filter(Boolean).join(' and ');
     const kind = { Journal: 'article', Magazine: 'article', Conference: 'inproceedings', 'Book Chapter': 'incollection', Thesis: /M\.S\./.test(p.venue) ? 'mastersthesis' : 'phdthesis', Preprint: 'misc' }[p.type];
     const venueField = { article: 'journal', inproceedings: 'booktitle', incollection: 'booktitle', phdthesis: 'school', mastersthesis: 'school', techreport: 'institution', misc: 'howpublished' }[kind];
-    const lines = [`@${kind}{${key},`, `  title = {${p.title}},`, `  author = {${authors}},`, `  ${venueField} = {${p.venue.replace(/^(M\.S\.|Ph\.D\.) (Thesis|Dissertation),\s*/, '').replace(/,\s*(Vol\.|pages?|\d{4}).*$/i, '')}},`, `  year = {${p.year}},`];
+    const lines = [`@${kind}{${key},`, `  title = {${p.title}},`, `  author = {${authors}},`, `  ${venueField} = {${p.venue.replace(/^(M\.S\.|Ph\.D\.) (Thesis|Dissertation),\s*/, '').replace(/\.?\s*\*Co-first authors.*$/i, '').replace(/,\s*(Vol\.|pages?|\d{4}).*$/i, '')}},`, `  year = {${p.year}},`];
     if (p.url && /doi\.org\//.test(p.url)) { p.doi = p.url; } if (p.doi) lines.push(`  doi = {${p.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//, '')}},`);
     if (p.award) lines.push(`  note = {${p.award}},`);
     lines[lines.length - 1] = lines[lines.length - 1].replace(/,$/, '');

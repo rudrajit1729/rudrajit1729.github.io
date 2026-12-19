@@ -1,5 +1,53 @@
 [
  {
+  "id": "choudhuri2026ysnp",
+  "type": "Conference",
+  "title": "You Shall Not Pass! Where and Why Developers Draw the Line on AI Autonomy",
+  "authors": "R Choudhuri, C Bird, C Badea, M Gerosa, A Sarma",
+  "venue": "49th IEEE/ACM International Conference on Software Engineering, ICSE 2027, Dublin, Ireland",
+  "venueShort": "ICSE",
+  "year": 2027,
+  "award": null,
+  "url": "https://arxiv.org/pdf/2607.00533",
+  "pdf": "https://arxiv.org/pdf/2607.00533",
+  "data": "https://zenodo.org/record/21060399",
+  "slides": null,
+  "selected": true,
+  "tags": [
+   "Human-AI Collaboration",
+   "Future of Work"
+  ],
+  "abstract": "As AI takes on more software work, the line between human and AI effort is shifting. Where developers draw that line around AI autonomy bears on how we design tools and roles that preserve meaningful work. Drawing on cognitive appraisal theory, work design, and automation research, we conducted a mixed-methods study of 448 professional developers at Microsoft to investigate their accepted levels of AI autonomy across software engineering work. Most developers accepted AI producing work under their oversight, although accepted autonomy varied substantively across tasks and individuals. Acceptance was lowest for identity-defining, human-facing, and design-oriented work, and higher among developers with more AI experience and risk tolerance. Task accountability was associated with lower odds of allowing AI to act on developers' behalf, whereas task identity was associated with lower odds of granting AI decision-making autonomy. Task demands had the opposite effect, increasing willingness to delegate decision-making to AI. Our findings suggest that preferences for AI autonomy reflect how developers cognitively experience their work, highlighting important considerations for designing meaningful work.",
+  "methods": [
+   "Large-scale surveys",
+   "Mixed methods analysis"
+  ]
+ },
+ {
+  "id": "schutz2026vibeparadox",
+  "type": "Conference",
+  "title": "The Vibe Paradox: What EEG Reveals About Your Brain When Vibe Coding",
+  "authors": "O Schutz*, R Choudhuri*, Y Qiao, F A Moussaoui, J Russo, Z Steine-Hanson, A Sarma",
+  "venue": "20th International Conference on Cooperative and Human Aspects of Software Engineering, CHASE 2027, Dublin, Ireland. *Co-first authors",
+  "venueShort": "CHASE",
+  "year": 2027,
+  "award": null,
+  "url": "https://arxiv.org/pdf/2611.02087",
+  "pdf": "https://arxiv.org/pdf/2611.02087",
+  "data": "https://doi.org/10.5281/zenodo.23828529",
+  "slides": null,
+  "selected": true,
+  "tags": [
+   "Human-AI Collaboration",
+   "Cognitive Effects"
+  ],
+  "abstract": "Much of the enthusiasm for vibe coding rests on two intuitive beliefs: that developers stay invested even when they no longer write the code, and that delegating more of the work to AI lowers their cognitive load. We investigated whether developers' neurophysiological states and interactions with AI are consistent with these beliefs when they work with agentic vs. non-agentic AI on their own project vs. a legacy codebase. We conducted an exploratory within-subjects crossover study with 11 participants across 22 sessions, recording EEG, on-screen activity, and prompts, and analyzed 7,924 EEG data points, 984 activities, and 141 prompts. Our findings contradict both beliefs. With the agent, participants remained indifferent to task outcomes, even on their own projects, and cognitive load was higher than with non-agentic AI. Their ways of interacting also shifted: with non-agentic AI, participants asked how the code worked and read it to verify changes; with the agent, they described desired app behavior and checked results in the running app. Our study reveals a vibe paradox: delegating to an agent left participants motivationally disinterested, even on their own projects, without relieving cognitive load, while coinciding with increased trust in AI.",
+  "methods": [
+   "Controlled experiments",
+   "Mixed methods analysis"
+  ]
+ },
+ {
   "id": "choudhuri2026guidelines",
   "type": "Conference",
   "title": "“What Should I Do?” Guidelines for Responsibly Integrating AI in Software Engineering",
@@ -101,30 +149,6 @@
   ]
  },
  {
-  "id": "schutz2026vibeparadox",
-  "type": "Preprint",
-  "title": "The Vibe Paradox: What EEG Reveals About Your Brain When Vibe Coding",
-  "authors": "O Schutz*, R Choudhuri*, Y Qiao, F A Moussaoui, J Russo, Z Steine-Hanson, A Sarma",
-  "venue": "Preprint, Nov 2026. *Co-first authors. OpenBCI",
-  "venueShort": "Preprint",
-  "year": 2026,
-  "award": null,
-  "url": "https://arxiv.org/pdf/2611.02087",
-  "pdf": "https://arxiv.org/pdf/2611.02087",
-  "data": "https://doi.org/10.5281/zenodo.23828529",
-  "slides": null,
-  "selected": true,
-  "tags": [
-   "Human-AI Collaboration",
-   "Cognitive Effects"
-  ],
-  "abstract": "Much of the enthusiasm for vibe coding rests on two intuitive beliefs: that developers stay invested even when they no longer write the code, and that delegating more of the work to AI lowers their cognitive load. We investigated whether developers' neurophysiological states and interactions with AI are consistent with these beliefs when they work with agentic vs. non-agentic AI on their own project vs. a legacy codebase. We conducted an exploratory within-subjects crossover study with 11 participants across 22 sessions, recording EEG, on-screen activity, and prompts, and analyzed 7,924 EEG data points, 984 activities, and 141 prompts. Our findings contradict both beliefs. With the agent, participants remained indifferent to task outcomes, even on their own projects, and cognitive load was higher than with non-agentic AI. Their ways of interacting also shifted: with non-agentic AI, participants asked how the code worked and read it to verify changes; with the agent, they described desired app behavior and checked results in the running app. Our study reveals a vibe paradox: delegating to an agent left participants motivationally disinterested, even on their own projects, without relieving cognitive load, while coinciding with increased trust in AI.",
-  "methods": [
-   "Controlled experiments",
-   "Mixed methods analysis"
-  ]
- },
- {
   "id": "choudhuri2026coworker",
   "type": "Preprint",
   "title": "What Makes a Great Co-Worker in an AI-Native Workplace?",
@@ -196,30 +220,6 @@
   "methods": [
    "Controlled experiments",
    "LLM-based tools & evaluation"
-  ]
- },
- {
-  "id": "choudhuri2026ysnp",
-  "type": "Preprint",
-  "title": "You Shall Not Pass! Where and Why Developers Draw the Line on AI Autonomy",
-  "authors": "R Choudhuri, C Bird, C Badea, M Gerosa, A Sarma",
-  "venue": "Under review. Preprint, Jul 2026. Microsoft",
-  "venueShort": "Preprint",
-  "year": 2026,
-  "award": null,
-  "url": "https://arxiv.org/pdf/2607.00533",
-  "pdf": "https://arxiv.org/pdf/2607.00533",
-  "data": "https://zenodo.org/record/21060399",
-  "slides": null,
-  "selected": true,
-  "tags": [
-   "Human-AI Collaboration",
-   "Future of Work"
-  ],
-  "abstract": "As AI takes on more software work, the line between human and AI effort is shifting. Where developers draw that line around AI autonomy bears on how we design tools and roles that preserve meaningful work. Drawing on cognitive appraisal theory, work design, and automation research, we conducted a mixed-methods study of 448 professional developers at Microsoft to investigate their accepted levels of AI autonomy across software engineering work. Most developers accepted AI producing work under their oversight, although accepted autonomy varied substantively across tasks and individuals. Acceptance was lowest for identity-defining, human-facing, and design-oriented work, and higher among developers with more AI experience and risk tolerance. Task accountability was associated with lower odds of allowing AI to act on developers' behalf, whereas task identity was associated with lower odds of granting AI decision-making autonomy. Task demands had the opposite effect, increasing willingness to delegate decision-making to AI. Our findings suggest that preferences for AI autonomy reflect how developers cognitively experience their work, highlighting important considerations for designing meaningful work.",
-  "methods": [
-   "Large-scale surveys",
-   "Mixed methods analysis"
   ]
  },
  {
