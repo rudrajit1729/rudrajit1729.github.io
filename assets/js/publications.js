@@ -227,7 +227,7 @@
     current = PUBS.filter(p => matches(p));
     if (S.sort === 'old') current.sort((a, b) => a.year - b.year || TYPE_ORDER[a.type] - TYPE_ORDER[b.type]);
     else if (S.sort === 'cites') current.sort((a, b) => b._cites - a._cites);
-    else current.sort((a, b) => b.year - a.year || TYPE_ORDER[a.type] - TYPE_ORDER[b.type]);
+    else current.sort((a, b) => b.year - a.year || (a.type === 'Preprint' ? -1 : TYPE_ORDER[a.type]) - (b.type === 'Preprint' ? -1 : TYPE_ORDER[b.type]));
     syncControls(); renderResults(); writeURL();
   }
 
